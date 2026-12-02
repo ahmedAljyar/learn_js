@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weather App</title>
+<link rel="stylesheet" href="style-weather.css">
+</head>
+<body>
+<main>
+  <form id="search">
+    <input id="city" type="text" placeholder="Search for a city" aria-label="City name" required>
+    <button type="submit">Search</button>
+  </form>
+
+  <div id="status">Search for a city to see its weather.</div>
+  <section id="result" hidden></section>
+
+  <div class="actions">
+    <button class="ghost" id="locate" type="button">Use my location</button>
+  </div>
+</main>
+
+<script src="app-weather.js"></script>
+</body>
+</html>
